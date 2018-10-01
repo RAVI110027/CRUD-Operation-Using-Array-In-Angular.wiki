@@ -1,4 +1,4 @@
-# **"Application For Maintaining Contact Information Using Angular"**
+# **Application For Maintaining Contact Information Using Angular**
 
 Footer is used to add metadata to the website or application.
 
