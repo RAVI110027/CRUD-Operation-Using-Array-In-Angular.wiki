@@ -1,4 +1,4 @@
-# **"Application For Maintaining Contact Information Using Angular"**
+# **Application For Maintaining Contact Information Using Angular**
 
 
 I have created the header using BootStrap to get responsive nature of website.
