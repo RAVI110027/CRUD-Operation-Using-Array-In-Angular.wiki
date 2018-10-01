@@ -2,6 +2,8 @@
 
 You can refer the following pages to know more about this Application.
 
+**Refer these pages to know about Functional Specification**
+
 **[1]** Project Requirement
 
 **[2]** Project Information
@@ -12,3 +14,5 @@ You can refer the following pages to know more about this Application.
 
 **[5]** Footer
 
+**Refer Following page to know about Technical Specification**
+**[6]** Pseudo Code and Flow
