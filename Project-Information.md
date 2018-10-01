@@ -1,4 +1,4 @@
-# **"Application For Maintaining Contact Information Using Angular"**
+# **Application For Maintaining Contact Information Using Angular**
 
 ### **Project Motive:** 
 
