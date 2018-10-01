@@ -16,4 +16,4 @@ You can refer the following pages to know more about this Application.
 
 **Refer Following page to know about Technical Specification**
 
-**[6]** Pseudo Code and Flow
+**[6]** Project Flow and Pseudo Code
